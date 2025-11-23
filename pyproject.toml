@@ -1,0 +1,24 @@
+[project]
+name = "bert-fine-tune"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "accelerate>=1.10.1",
+    "datasets>=4.1.1",
+    "evaluate>=0.4.6",
+    "kagglehub>=0.3.13",
+    "numpy>=2.3.3",
+    "scikit-learn>=1.7.2",
+    "torch>=2.8.0",
+    "transformers>=4.56.2",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+exclude = ["data*", "logs*", "models*", "results*", "tests*"]
+# --------------------------------------

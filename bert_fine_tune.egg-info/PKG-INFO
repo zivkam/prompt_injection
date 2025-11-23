@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: bert-fine-tune
+Version: 0.1.0
+Summary: Add your description here
+Requires-Python: >=3.12
+Description-Content-Type: text/markdown
+Requires-Dist: accelerate>=1.10.1
+Requires-Dist: datasets>=4.1.1
+Requires-Dist: evaluate>=0.4.6
+Requires-Dist: kagglehub>=0.3.13
+Requires-Dist: numpy>=2.3.3
+Requires-Dist: scikit-learn>=1.7.2
+Requires-Dist: torch>=2.8.0
+Requires-Dist: transformers>=4.56.2
